@@ -1,5 +1,5 @@
-legend
-mythic
+legal
+mythicigal
 epic
 rare
 common
