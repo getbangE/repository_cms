@@ -1,0 +1,6 @@
+legend
+mythic
+epic
+rare
+common
+suprem
